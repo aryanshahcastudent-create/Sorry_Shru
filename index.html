@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shreya ❤️</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 24px; font-family: Georgia, 'Times New Roman', serif;
+    color: #563b46; background: radial-gradient(circle at top, #fff2f5, #f8dfe8 55%, #f4d5e1);
+  }
+  .card {
+    width: min(100%, 520px); padding: 34px 26px; text-align: center;
+    background: rgba(255,255,255,.9); border: 1px solid #f4cbd8;
+    border-radius: 26px; box-shadow: 0 18px 55px rgba(126,65,87,.14);
+  }
+  .heart { font-size: 38px; margin-bottom: 12px; }
+  h1 { font-size: clamp(28px, 7vw, 39px); margin: 8px 0 12px; color: #a64f70; }
+  p { font-size: 17px; line-height: 1.7; }
+  button {
+    border: 0; border-radius: 999px; padding: 14px 24px; margin: 9px 5px 0;
+    background: #bd6686; color: white; font-size: 16px; cursor: pointer;
+    box-shadow: 0 7px 18px rgba(189,102,134,.24);
+  }
+  button:hover { background: #a94f72; }
+  .hidden { display: none; }
+  .message { text-align: left; margin-top: 24px; }
+  .message p { font-size: 16px; }
+  .signoff { text-align: center; color: #a64f70; font-weight: bold; margin-top: 22px; }
+  .small { font-family: Arial, sans-serif; font-size: 12px; color: #9b7886; margin-top: 24px; }
+  .choices { margin-top: 18px; }
+  .choice-yes { background: #bd6686; }
+  .choice-no { background: #8e7780; }
+  #answer { margin-top: 20px; color: #a64f70; font-weight: bold; }
+</style>
+</head>
+<body>
+<main class="card">
+  <section id="step1">
+    <div class="heart">💗</div>
+    <h1>Hey Shreyaaaa!</h1>
+    <p>Someone has a little something to tell you… 🥺</p>
+    <button onclick="showStep(2)">Open this, please ❤️</button>
+  </section>
+
+  <section id="step2" class="hidden">
+    <div class="heart">🥺🫶</div>
+    <h1>Just one more click…</h1>
+    <p>Promise, this comes straight from the heart.</p>
+    <button onclick="showStep(3)">Okay, tell me 💌</button>
+  </section>
+
+  <section id="step3" class="hidden">
+    <div class="heart">❤️🫂</div>
+    <h1>For my Shreyaaaa</h1>
+    <div class="message">
+      <p>Shreyaaaa 🥺❤️</p>
+      <p>Baby I am really really sorry yaar 😭❤️ mujhe pata hai maine tujhe bahut hurt kiya hai and I swear mujhe bilkul achha nahi lag raha ki meri wajah se tujhe itna bura feel hua.</p>
+      <p>Meri bachhiii, tu samajh na yaar, I never ever want to be the reason behind your sadness. Tu mere liye kitni important hai woh shayad main words mein kabhi explain hi nahi kar paunga. I love you so muchhhh meri jaan 😭❤️🫂</p>
+      <p>Mujhe pata hai sirf sorry bolne se sab theek nahi ho jayega, but baby sach mein I don't want to repeat the things that hurt you. I just want to love you properly, understand you and keep you happy. 🥺💗</p>
+      <p>And please kabhi ye mat sochna ki tu mere liye less important hai ya tera hona mere liye normal hai. TU MERI HAI AUR BAHUT SPECIAL HAI MERE LIYE 😭❤️</p>
+      <p>I miss your pyaari si smile, your cute talks, everythingggg. Bas mann kar raha hai tujhe tight hug karu aur saara gussa khatam kar duuu 🫂🫂😘</p>
+      <p>I LOVE YOUUUU SO SO SO MUCHHHH MERI SHREYAAAAA ❤️💋🧿</p>
+      <p>Sorry meri bachhi, genuinely sorry. 🥺❤️</p>
+    </div>
+    <div class="signoff">— Yours, Aryan ❤️</div>
+
+    <div class="choices">
+      <div class="heart">🥺💗</div>
+      <h1 style="font-size:28px;">Will you forgive me?</h1>
+      <button class="choice-yes" onclick="answerYes()">Option A: Yes my Aryan ❤️</button>
+      <button class="choice-no" onclick="answerNo()">Option B: Get lost 🙈</button>
+      <p id="answer" aria-live="polite"></p>
+    </div>
+    <div class="small">Made with love, just for you.</div>
+  </section>
+</main>
+<script>
+function showStep(n) {
+  [1,2,3].forEach(i => document.getElementById('step' + i).classList.toggle('hidden', i !== n));
+}
+function answerYes() {
+  document.getElementById('answer').textContent = "YAYYYYY! 🥹❤️ Thank you meri bachhiii. Tightest hugggg for youuu! 🫂😘";
+}
+function answerNo() {
+  document.getElementById('answer').textContent = "Areeee Shreyaaaa 😭😂 itna bhi gussa mat ho yaar… ek tight hug toh le lo pehle 🫂❤️";
+}
+</script>
+</body>
+</html>
